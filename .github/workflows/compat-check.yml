@@ -90,9 +90,13 @@ jobs:
           wp core install --path="$WP_DIR" --url=http://127.0.0.1:8080 --title="Compatibility check" \
             --admin_user=admin --admin_password="$(openssl rand -hex 16)" --admin_email=ci@example.com --skip-email
           wp plugin install elementor --version="$DEP_VERSION" --activate --path="$WP_DIR"
+          # A fresh Elementor install asks to redirect to its setup screen on the next admin-style load.
+          # WP-CLI would stop silently at that redirect, so clear it before activating this plugin.
+          wp transient delete elementor_activation_redirect --path="$WP_DIR" || true
           mkdir -p "$WP_DIR/wp-content/plugins/shaban-visual-tabs-elementor"
           rsync -a --exclude-from=.distignore ./ "$WP_DIR/wp-content/plugins/shaban-visual-tabs-elementor/"
           wp plugin activate shaban-visual-tabs-elementor --path="$WP_DIR"
+          wp plugin is-active shaban-visual-tabs-elementor --path="$WP_DIR" || { wp plugin list --path="$WP_DIR"; echo "::error::shaban-visual-tabs-elementor did not activate"; exit 1; }
           echo "WordPress $(wp core version --path="$WP_DIR"), Elementor $DEP_VERSION, PHP $(php -r 'echo PHP_VERSION;')"
 
       - name: Start a web server
