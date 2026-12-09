@@ -81,6 +81,12 @@ No. This plugin does not use Elementor's Nested Elements API. For complex tab co
 
 Set Header Display to Horizontal Carousel Tabs, then set Carousel Offside Scroll to "No — Wrap Inside Container".
 
+== Screenshots ==
+
+1. Editing the tabs widget in Elementor: header type, icon, trigger slug and content for each tab.
+2. Icon and text tab headers on the front end.
+3. The plugin dashboard with the quick-start guide.
+
 == Changelog ==
 
 = 1.0.2 =
