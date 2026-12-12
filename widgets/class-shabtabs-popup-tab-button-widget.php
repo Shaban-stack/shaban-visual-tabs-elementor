@@ -150,7 +150,7 @@ class SHABTABS_Popup_Tab_Button_Widget extends Widget_Base {
 				'label' => esc_html__( 'Tab Trigger Slug', 'shaban-visual-tabs-elementor' ),
 				'type' => Controls_Manager::TEXT,
 				'placeholder' => 'project-one',
-				'description' => esc_html__( 'Must match the Tab Trigger Slug inside the Advance Tabs widget.', 'shaban-visual-tabs-elementor' ),
+				'description' => esc_html__( 'Must match the Tab Trigger Slug inside the Image Hover Tabs widget.', 'shaban-visual-tabs-elementor' ),
 				'label_block' => true,
 			]
 		);

@@ -33,7 +33,7 @@ class SHABTABS_Image_Tabs_Widget extends Widget_Base {
 	}
 
 	public function get_keywords() {
-		return [ 'tabs', 'image tabs', 'hover', 'portfolio', 'video', 'ai lab', 'advanced tabs' ];
+		return [ 'tabs', 'image tabs', 'hover', 'portfolio', 'video', 'ai lab', 'advanced tabs', 'advance tabs' ];
 	}
 
 	public function get_style_depends() {
