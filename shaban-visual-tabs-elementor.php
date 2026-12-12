@@ -3,7 +3,7 @@
  * Plugin Name: Shaban Visual Tabs for Elementor
  * Plugin URI: https://wordpress.org/plugins/shaban-visual-tabs-elementor/
  * Description: Visual tab layouts for Elementor with image, icon, text headers, responsive grid/carousel controls, and popup tab connector support.
- * Version: 1.0.2
+ * Version: 1.0.3
  * Requires at least: 5.8
  * Requires PHP: 7.4
  * Requires Plugins: elementor
@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 if ( ! defined( 'SHABTABS_PLUGIN_FILE' ) )  define( 'SHABTABS_PLUGIN_FILE',  __FILE__ );
 if ( ! defined( 'SHABTABS_PLUGIN_PATH' ) )  define( 'SHABTABS_PLUGIN_PATH',  plugin_dir_path( __FILE__ ) );
 if ( ! defined( 'SHABTABS_PLUGIN_URL' ) )   define( 'SHABTABS_PLUGIN_URL',   plugin_dir_url( __FILE__ ) );
-if ( ! defined( 'SHABTABS_VERSION' ) )      define( 'SHABTABS_VERSION',      '1.0.2' );
+if ( ! defined( 'SHABTABS_VERSION' ) )      define( 'SHABTABS_VERSION',      '1.0.3' );
 
 final class SHABTABS_Plugin {
 
