@@ -5,7 +5,7 @@ Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: elementor
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -89,6 +89,11 @@ Set Header Display to Horizontal Carousel Tabs, then set Carousel Offside Scroll
 
 == Changelog ==
 
+= 1.0.3 =
+* New: a "Rate this plugin" link on the Plugins screen.
+* Fix: the dashboard and readme now use the widget's real name, Image Hover Tabs, and searching "advance tabs" in Elementor finds it.
+* Tested up to WordPress 7.2 and Elementor 4.4.
+
 = 1.0.2 =
 * Tested up to WordPress 7.1.
 * Added the full GPL-2.0 license file.
@@ -101,6 +106,9 @@ Set Header Display to Horizontal Carousel Tabs, then set Carousel Offside Scroll
 * Initial public release.
 
 == Upgrade Notice ==
+
+= 1.0.3 =
+Adds a Rate this plugin link and uses the widget's real name, Image Hover Tabs, in the dashboard.
 
 = 1.0.2 =
 Compatibility update for WordPress 7.1.
