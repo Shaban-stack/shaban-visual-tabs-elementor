@@ -37,7 +37,7 @@ This plugin is an independent add-on for Elementor and is not affiliated with, e
 Recommended popup workflow:
 
 1. Create an Elementor Popup.
-2. Add the Shaban Visual Tabs widget inside the popup.
+2. Add the Image Hover Tabs widget inside the popup.
 3. Set a Tab Trigger Slug inside the target tab item. Example: `project-one`.
 4. On the page, use Elementor's native Button, Icon, Image, or Container to open the popup.
 5. In that Elementor trigger widget, go to Advanced > CSS Classes.
@@ -56,7 +56,7 @@ Supported trigger class formats:
 1. Upload the plugin folder to `/wp-content/plugins/`, or install the ZIP through WordPress > Plugins > Add New > Upload Plugin.
 2. Activate the plugin.
 3. Edit a page with Elementor.
-4. Search for "Shaban Visual Tabs".
+4. Search for "Image Hover Tabs" in the widget panel. It is listed under the Shaban Visual Tabs for Elementor category.
 5. Add the widget and configure the tab items.
 
 == Frequently Asked Questions ==

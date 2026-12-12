@@ -119,7 +119,7 @@ final class SHABTABS_Plugin {
 						<span class="aet-widget-badge aet-widget-badge-primary">Primary</span>
 					</div>
 					<div>
-						<div class="aet-widget-name">Advance Tabs</div>
+						<div class="aet-widget-name">Image Hover Tabs</div>
 						<div class="aet-widget-desc">Full tab widget with image / icon / text / image+text / icon+text tab headers, hover overlays, responsive grid &amp; carousel, and popup-tab connector support.</div>
 					</div>
 				</div>
@@ -140,7 +140,7 @@ final class SHABTABS_Plugin {
 				<p class="aet-subtitle">Get tabs on your page in under 2 minutes</p>
 				<ol class="aet-steps">
 					<li>Open a page in Elementor editor.</li>
-					<li>Search for <strong>Advance Tabs</strong> in the widget panel.</li>
+					<li>Search for <strong>Image Hover Tabs</strong> in the widget panel.</li>
 					<li>Drag it onto the canvas.</li>
 					<li>Click <strong>Tabs → Add Item</strong> to add each tab.</li>
 					<li>Set each tab's <strong>Header Type</strong>: Image, Icon, Text, Image+Text, or Icon+Text.</li>
@@ -162,8 +162,8 @@ final class SHABTABS_Plugin {
 				<h3>Step-by-Step Setup</h3>
 				<ol class="aet-steps">
 					<li>Create an <strong>Elementor Popup</strong> (Templates → Popups).</li>
-					<li>Place the <strong>Advance Tabs</strong> widget <em>inside</em> that popup.</li>
-					<li>In the Advance Tabs widget, expand the tab you want to target and set its <strong>Tab Trigger Slug</strong>.<br>Example: <span class="aet-code">project-one</span></li>
+					<li>Place the <strong>Image Hover Tabs</strong> widget <em>inside</em> that popup.</li>
+					<li>In the Image Hover Tabs widget, expand the tab you want to target and set its <strong>Tab Trigger Slug</strong>.<br>Example: <span class="aet-code">project-one</span></li>
 					<li>On the <em>page</em> (outside the popup), add a normal Elementor <strong>Button / Icon / Image / Container</strong>.</li>
 					<li>Set that element's link to <strong>open the popup</strong> using Elementor's Dynamic Tags → Popup action.</li>
 					<li>In that same element, go to <strong>Advanced → CSS Classes</strong>.</li>
@@ -176,7 +176,7 @@ final class SHABTABS_Plugin {
 					<thead><tr><th>Where</th><th>Value</th><th>Notes</th></tr></thead>
 					<tbody>
 						<tr>
-							<td>Advance Tabs widget → Tab item → <strong>Tab Trigger Slug</strong></td>
+							<td>Image Hover Tabs widget → Tab item → <strong>Tab Trigger Slug</strong></td>
 							<td><span class="aet-code">project-one</span></td>
 							<td>Set inside the widget for each tab</td>
 						</tr>
